@@ -1,6 +1,6 @@
 # CasaCar
 
-<img src="casacar-logo.svg" alt="casacar logo" width="60" height="60" />
+<img src="casacar-logo.svg" alt="casacar logo" width="100" height="100" />
 
 
 CasaCar is a full-stack car rental platform built for the Moroccan market. It combines a public booking website for customers with a complete administration dashboard for managing vehicles, agencies, reservations, offers, payments, reviews and users.

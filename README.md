@@ -1,6 +1,5 @@
 # CasaCar
 
-/
 CasaCar is a full-stack car rental platform built for the Moroccan market. It combines a public booking website for customers with a complete administration dashboard for managing vehicles, agencies, reservations, offers, payments, reviews and users.
 
 The project is split into two applications:

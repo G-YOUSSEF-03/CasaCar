@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: #f8fafc;
+    color: #111827;
+    overflow-x: hidden;
+    font-family:
+      Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", sans-serif;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+.landing-dot-pattern {
+  pointer-events: none;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: min(15rem, 28vw);
+  height: min(11.5rem, 22vh);
+  opacity: 0.42;
+  background-image: radial-gradient(circle, #9ca3af 1.5px, transparent 1.6px);
+  background-size: 14px 14px;
+  mask-image: linear-gradient(to top right, #000 15%, transparent 72%);
+}
+
+@media (max-width: 767px) {
+  .landing-dot-pattern {
+    display: none;
+  }
+}
+
+.brand-carousel-track {
+  animation: brand-scroll 42s linear infinite;
+}
+
+.brand-carousel-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes brand-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - var(--brand-half-gap)));
+  }
+}

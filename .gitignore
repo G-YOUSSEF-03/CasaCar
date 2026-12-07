@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+dist-ssr/
+build/
+public/build/
+public/hot
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.testing.example
+
+# Framework / tool caches
+.phpunit.result.cache
+.phpunit.cache/
+.phpactor.json
+*.sqlite
+*.sqlite3
+/auth.json
+
+# Laravel runtime files
+storage/*.key
+storage/pail/
+/public/storage
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Browser/test artifacts
+.chrome-about-*/
+.chrome-about-mobile-*/
+.chrome-about-430-*/
+.edge-about-test/
+.edge-reservations-test/
+
+# Editors and OS files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

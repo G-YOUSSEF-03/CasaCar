@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Vehicle image unavailable">
+  <rect width="640" height="360" fill="#f8fafc"/>
+  <path d="M166 218h24l30-62c8-17 24-27 43-27h116c19 0 36 10 44 27l29 62h22c16 0 30 13 30 30v28h-42a44 44 0 0 1-86 0H263a44 44 0 0 1-86 0h-41v-28c0-17 13-30 30-30Z" fill="#e2e8f0"/>
+  <path d="m246 161-25 51h199l-24-51c-4-8-12-13-21-13H268c-9 0-18 5-22 13Z" fill="#ffffff"/>
+  <circle cx="220" cy="276" r="23" fill="#94a3b8"/>
+  <circle cx="419" cy="276" r="23" fill="#94a3b8"/>
+  <path d="M267 148v64M342 148v64" stroke="#cbd5e1" stroke-width="10" stroke-linecap="round"/>
+  <path d="M252 90h136" stroke="#cbd5e1" stroke-width="16" stroke-linecap="round"/>
+  <text x="320" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#64748b">CasaCar</text>
+</svg>
